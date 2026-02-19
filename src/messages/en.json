@@ -1,0 +1,195 @@
+{
+  "nav": {
+    "projects": "Projects",
+    "skills": "Skills",
+    "about": "About",
+    "contact": "Contact",
+    "downloadCv": "Download CV"
+  },
+
+  "home": {
+    "kicker": "Meriam Mabrouk • Software Engineer",
+    "heroTitle": "Designing and building scalable web & mobile applications",
+    "heroSubtitle": "Full-Stack and Mobile Developer with strong frontend expertise in Next.js and React. Experienced with Node.js and .NET, building scalable, production-ready applications with clean architecture and strong user focus.",
+    "ctaProjects": "View Projects",
+    "ctaContact": "Contact Me",
+
+    "projectsTitle": "Selected Projects",
+    "projectsSubtitle": "A focused set of projects showcasing clean UI, UX thinking, and production-ready practices.",
+
+    "skillsTitle": "Skills",
+    "skillsFrontendTitle": "Frontend",
+    "skillsFrontendText": "Next.js, React, Tailwind CSS, HTML, CSS, JavaScript/TypeScript",
+    "skillsMobileBackendTitle": "Mobile & Backend",
+    "skillsMobileBackendText": "React Native, .NET Core, REST APIs, Node.js, Git",
+
+    "aboutTitle": "About",
+    "aboutText": "I am a full-stack and mobile developer with several years of experience designing, building and deploying web and mobile applications. I specialize in Next.js, React Native and .NET, with a strong focus on clean architecture, scalable systems and maintainable code. I enjoy turning product ideas into robust, real-world solutions that balance technical quality and user experience.",
+
+    "contactTitle": "Contact",
+    "contactText": "Want to work together? Send me an email.",
+    "emailMe": "Email Me",
+    "backToTop": "Back to top",
+    
+    "experienceTitle": "Experience & Education",
+    "exp1Title": "Software Engineer",
+    "exp1Text": "Experience building modern web and mobile applications using Next.js, React Native, and REST APIs. Focus on clean UI, maintainable code, and real-world use cases.",
+    "eduTitle": "Education",
+    "eduText": "Background in software development with a strong interest in full-stack architecture, frontend UX, and scalable applications.",
+
+    "projects": {
+      "jobBoard": {
+        "title": "Job Board",
+        "tag": "Frontend",
+        "description": "A modern job board UI built with Next.js and Tailwind. Browse listings, search by title/company, filter by location and job type, and open SEO-ready job detail pages.",
+        "h1": "Search by title or company",
+        "h2": "Filters: location & job type",
+        "h3": "Dynamic job details + metadata"
+      },
+      "cityEvents": {
+        "title": "City Events App",
+        "tag": "Mobile",
+        "description": "A React Native app to discover events by city with categories, map view, and saved favorites.",
+        "h1": "Event discovery",
+        "h2": "Map view",
+        "h3": "Favorites & filters"
+      },
+      "taskManager": {
+        "title": "Task Manager (Trello light)",
+        "tag": "Full-Stack",
+        "description": "A Trello-like task manager with boards, lists, and cards—built to showcase full-stack architecture.",
+        "h1": "Auth",
+        "h2": "Drag & drop",
+        "h3": "Activity log"
+      }
+    },
+    "heroChips": {
+      "stackWeb": "Next.js • Tailwind • TypeScript",
+      "stackMobile": "React Native • Expo",
+      "available": "Open to opportunities"
+    },
+    "heroPreview": {
+      "title": "Featured UI",
+      "badge": "Preview",
+      "jobBoardDesc": "Search + filters + dynamic detail pages",
+      "cityEventsDesc": "Discovery + map + favorites",
+      "footer": "Clean UI • Performance • Maintainability"
+    }
+    
+  },
+
+  "jobBoard": {
+    "kicker": "Case Study",
+    "title": "Job Board",
+    "intro": "A modern job board frontend built with Next.js and Tailwind CSS. Users can browse listings, search by title/company, apply filters, and open SEO-ready job detail pages.",
+    "github": "View on GitHub",
+    "back": "Back to Projects",
+
+    "overviewTitle": "Overview",
+    "overviewText": "This project focuses on clean UI architecture, reusable components, and a smooth browsing experience. It demonstrates routing, component composition, and simple state-driven filtering on the frontend.",
+
+    "featuresTitle": "Key Features",
+    "f1": "Job listing cards with a responsive layout",
+    "f2": "Search by job title or company",
+    "f3": "Filters: location and job type",
+    "f4": "Dynamic job details pages with metadata",
+    "f5": "Custom 404 page and empty states",
+
+    "techTitle": "Tech Stack",
+    "techText": "Next.js (App Router), TypeScript, Tailwind CSS. Structured folders for components, types, and mock data.",
+
+    "improvementsTitle": "Next Improvements",
+    "i1": "Connect to a real API and add pagination",
+    "i2": "Add favorites and saved jobs",
+    "i3": "Add authentication for an admin/recruiter area",
+
+    "roleTitle": "My Role",
+    "roleText": "Designed and implemented the frontend architecture using Next.js App Router. Focused on component reusability, SEO optimization and clean UI structure.",
+
+    "builtTitle": "What I Built",
+    "builtText": "Developed dynamic job listing pages, filtering logic and reusable UI components. Implemented metadata for SEO and structured routing.",
+
+    "decisionsTitle": "Key Technical Decisions",
+    "decisionsText": "Chose Next.js App Router for modern routing and SEO benefits. Structured the project with modular components and clean data separation."
+
+  },
+
+  "cityEventsCaseStudy": {
+    "kicker": "Case Study",
+    "title": "City Events App",
+    "intro": "A mobile app concept built with React Native to discover events by city, explore categories, and save favorites. Designed for a smooth browsing experience with clean UI patterns.",
+    "github": "View on GitHub",
+    "back": "Back to Projects",
+
+    "overviewTitle": "Overview",
+    "overviewText": "This project showcases mobile UI architecture, reusable components, and scalable screens. It focuses on UX details like loading states, filtering, and clear navigation patterns.",
+
+    "featuresTitle": "Key Features",
+    "f1": "Event list with categories and search",
+    "f2": "Event details screen (date, location, description)",
+    "f3": "Favorites (save/remove events)",
+    "f4": "Map view (optional) for event locations",
+    "f5": "Offline-friendly caching (optional) and loading skeletons",
+
+    "techTitle": "Tech Stack",
+    "techText": "React Native (Expo recommended), TypeScript, React Navigation. State management can be handled with Context or Zustand.",
+
+    "improvementsTitle": "Next Improvements",
+    "i1": "Add real data via an events API",
+    "i2": "Add filters: date range, distance, and categories",
+    "i3": "Add push notifications for saved events",
+
+    "roleTitle": "My Role",
+    "roleText": "Designed the mobile UI architecture and implemented navigation, reusable components and state management. Focused on smooth UX and scalable screen structure.",
+
+    "builtTitle": "What I Built",
+    "builtText": "Developed event listing screens, detail views, favorites logic and filtering system. Structured components for maintainability and clean separation of concerns.",
+
+    "decisionsTitle": "Key Technical Decisions",
+    "decisionsText": "Chose React Native with Expo for rapid iteration and cross-platform support. Implemented modular screen structure and reusable UI components for scalability."
+
+  },
+
+  "taskManagerCaseStudy": {
+    "kicker": "Case Study",
+    "title": "Task Manager (Trello light)",
+    "intro": "A Trello-like full-stack task manager to demonstrate real-world architecture: authentication, boards/lists/cards, and scalable API design. Built to highlight clean UI and backend structure.",
+    "github": "View on GitHub",
+    "back": "Back to Projects",
+
+    "overviewTitle": "Overview",
+    "overviewText": "This project is designed as a realistic productivity tool: users create boards, organize lists, and manage cards with status and details. The goal is to demonstrate both frontend UX and backend architecture.",
+
+    "featuresTitle": "Key Features",
+    "f1": "Authentication (JWT) and user accounts",
+    "f2": "Boards → Lists → Cards (CRUD)",
+    "f3": "Drag & drop (planned) with persistence",
+    "f4": "Activity log (who did what)",
+    "f5": "Responsive UI and reusable components",
+
+    "architectureTitle": "Architecture",
+    "architectureText": "The app follows a clean separation between frontend and backend, with a REST API and a relational database. It’s structured to scale with more features over time.",
+    "a1": "Frontend: Next.js + Tailwind (component-driven UI)",
+    "a2": "Backend: .NET Core Web API (controllers/services)",
+    "a3": "Database: PostgreSQL or SQL Server (entities + migrations)",
+
+    "techTitle": "Tech Stack",
+    "techText": "Next.js (TypeScript, Tailwind) on the frontend. .NET Core Web API on the backend. Database with EF Core (recommended) and REST endpoints.",
+
+    "improvementsTitle": "Next Improvements",
+    "i1": "Real-time updates with SignalR (optional)",
+    "i2": "Permissions and shared boards",
+    "i3": "Notifications and advanced filtering",
+    "roleTitle": "My Role",
+
+    "roleText": "Designed and implemented both frontend and backend architecture. Built authentication flow, board logic and structured the API for scalability.",
+
+    "builtTitle": "What I Built",
+    "builtText": "Implemented board, list and card CRUD logic with clean separation of concerns. Designed reusable UI components and REST endpoints.",
+
+    "decisionsTitle": "Key Technical Decisions",
+    "decisionsText": "Chose a relational database for structured board relationships. Used modular backend services and reusable frontend components for maintainability."
+  }
+
+  
+}

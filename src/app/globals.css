@@ -1,8 +1,15 @@
 @import "tailwindcss";
 
+/* Dark-only: on fixe directement la base en dark */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #05060a; /* légèrement bleuté (premium) */
+  --foreground: #f3f4f6; /* proche neutral-100 */
+}
+
+/* Gardé si jamais tu utilises encore la classe dark, mais identique */
+.dark {
+  --background: #05060a;
+  --foreground: #f3f4f6;
 }
 
 @theme inline {
@@ -12,15 +19,78 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
+  font-family: var(--font-sans);
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Animations glow */
+@keyframes floatSlow {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -18px, 0) scale(1.03);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes driftSlow {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-18px, 14px, 0) scale(1.04);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+/* Grain plus fin, plus “premium” */
+.noise {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  /* bruit plus fin et moins contrasté */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.65' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
+
+  opacity: 0.07;
+  mix-blend-mode: soft-light;
+}
+
+@layer components {
+  /* Card / surface glass premium */
+  .surface {
+    @apply rounded-3xl border border-neutral-800/60 bg-neutral-900/40 backdrop-blur-xl
+      shadow-[0_10px_40px_rgba(0,0,0,0.35)] transition;
+  }
+
+  .surface-hover {
+    @apply hover:bg-neutral-900/55 hover:border-violet-500/30 hover:ring-1 hover:ring-violet-500/15;
+  }
+
+  /* Small chips / badges (hero chips) */
+  .chip {
+    @apply rounded-full border border-neutral-800/60 bg-neutral-900/30 backdrop-blur-xl
+      px-3 py-1 text-xs text-neutral-300 shadow-[0_10px_30px_rgba(0,0,0,0.25)];
+  }
+  .badge-kicker {
+    @apply inline-flex items-center gap-2 rounded-full
+        border border-neutral-800/60 bg-neutral-900/30 backdrop-blur-2xl
+        px-3 py-1 text-sm font-medium text-neutral-200
+        shadow-[0_10px_40px_rgba(0,0,0,0.25)];
+  }
+
+  .preview-item {
+    @apply rounded-2xl border border-neutral-800/60 bg-neutral-950/30 p-4;
+  }
 }
